@@ -1,4 +1,4 @@
-### 2017-1-26: Pixhawk initial setup, mandatory hardware configuration
+### 2017-1-18: Pixhawk initial setup, mandatory hardware configuration
 Official website for mandatory hardware configuration:
 http://ardupilot.org/copter/docs/configuring-hardware.html
 
