@@ -29,12 +29,16 @@ http://ardupilot.org/copter/docs/common-fpv-first-person-view.html
 Minim OSD:
 http://ardupilot.org/copter/docs/common-minim-osd-quick-installation-guide.html
 
+![](https://github.com/mblsktxy/3DR-X8Plus/blob/master/Images/Tear_Down_1.JPG)
+![](https://github.com/mblsktxy/3DR-X8Plus/blob/master/Images/Tear_Down_2.JPG)
+![](https://github.com/mblsktxy/3DR-X8Plus/blob/master/Images/Tear_Down_3.JPG)
+
 ## 2017-2-21:
 ### Assemble X8+ back
-I cleaned the dust inside X8+ and put it back. It accually took me the whole morning to assemble it back. Now it looks cleaner. Hope it is ready for the first flight.
+I cleaned the dust inside X8+ and put it back. It actually took me the whole morning to assemble it back. Now it looks cleaner. Hope it is ready for the first flight.
 
 Gimbal installation:
-
+https://github.com/mblsktxy/3DR-X8Plus/blob/master/Manual/Gimbal-User-Guide-vA.pdf
 Motor rotations and propeller installation:
 http://ardupilot.org/copter/docs/connect-escs-and-motors.html
 
