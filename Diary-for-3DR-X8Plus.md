@@ -39,8 +39,11 @@ I cleaned the dust inside X8+ and put it back. It actually took me the whole mor
 
 Gimbal installation:
 https://github.com/mblsktxy/3DR-X8Plus/blob/master/Manual/Gimbal-User-Guide-vA.pdf
+
 Motor rotations and propeller installation:
 http://ardupilot.org/copter/docs/connect-escs-and-motors.html
+
+![](https://github.com/mblsktxy/3DR-X8Plus/blob/master/Images/Assemble_Back.JPG)
 
 ## 2017-2-24:
 ### Clean up the case for X8+
@@ -51,4 +54,6 @@ First flight was performed at 4:30am, X8+ crashed immediately after taking off. 
 
 ESC Calibration:
 http://ardupilot.org/copter/docs/esc-calibration.html
+
+![](https://github.com/mblsktxy/3DR-X8Plus/blob/master/Images/First_Flight.JPG)
 
