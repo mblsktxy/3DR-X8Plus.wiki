@@ -4,6 +4,7 @@ I teared down X8+, connected the most basic component to Pixhawk, and did the in
 
 Official website for mandatory hardware configuration:
 http://ardupilot.org/copter/docs/configuring-hardware.html
+
 Good video about Pixhawk initial setup:
 https://www.youtube.com/watch?v=uH2iCRA9G7k&t=1124s
 
@@ -21,8 +22,10 @@ I completely teared down X8+ except the motors. Now I had a clearer understandin
 
 Pixhawk Wiring:
 http://ardupilot.org/copter/docs/common-pixhawk-wiring-and-quick-start.html
+
 Ardupilot FPV:
 http://ardupilot.org/copter/docs/common-fpv-first-person-view.html 
+
 Minim OSD:
 http://ardupilot.org/copter/docs/common-minim-osd-quick-installation-guide.html
 
